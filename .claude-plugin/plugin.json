@@ -1,0 +1,21 @@
+{
+  "name": "gpt-pro-context-handoff",
+  "version": "1.0.0",
+  "description": "Hand off curated project context to ChatGPT Pro over plaintext HTTPS, then drive the chatgpt.com session via Browser Use.",
+  "author": {
+    "name": "adrianleb",
+    "url": "https://github.com/adrianleb"
+  },
+  "repository": "https://github.com/adrianleb/gpt-pro-context-handoff-skill",
+  "homepage": "https://github.com/adrianleb/gpt-pro-context-handoff-skill",
+  "license": "MIT",
+  "keywords": [
+    "gpt-pro",
+    "chatgpt",
+    "context-handoff",
+    "browser-use",
+    "codex",
+    "claude-code",
+    "agent-skills"
+  ]
+}

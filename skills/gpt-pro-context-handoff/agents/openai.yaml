@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Pro Context Handoff"
+  short_description: "Serve text context to GPT Pro over HTTPS."
+  default_prompt: "Use GPT Pro Context Handoff to create a plaintext context file, serve it over HTTPS, prompt ChatGPT Pro through Browser Use, and monitor the response."
